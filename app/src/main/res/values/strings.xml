@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Default strings: English. Used for English system language and as the
+     fallback for any system language without a dedicated translation. -->
+<resources>
+    <string name="app_name">Text Reader</string>
+    <string name="app_subtitle">قارئ النصوص</string>
+    <string name="open_file">Open file</string>
+    <string name="theme_toggle_desc">Toggle theme</string>
+
+    <string name="banner_tag">Listening space</string>
+    <string name="banner_title">Turn text into voice</string>
+    <string name="banner_subtitle">Write, import, and listen with ease.</string>
+
+    <string name="card_title_text">Text</string>
+    <string name="default_char_count">0 characters</string>
+    <string name="hint_write_text">Write your text here…</string>
+    <string name="paste_text">Paste text</string>
+    <string name="clear_text">Clear text</string>
+
+    <string name="reading_control_title">Reading controls</string>
+    <string name="status_ready">Ready to read</string>
+    <string name="status_playing">Reading…</string>
+    <string name="status_paused">Paused</string>
+
+    <string name="voice_label">Voice</string>
+    <string name="voice_selection_label">Reading voice</string>
+    <string name="default_voice_name">Arabic · System voice</string>
+
+    <string name="read">Read</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="stop">Stop</string>
+
+    <string name="tts_not_available">Text-to-Speech is not available</string>
+    <string name="write_something">Please write some text to read</string>
+    <string name="reading_file">Reading the file…</string>
+
+    <string name="empty_title">Start with a new text</string>
+    <string name="empty_subtitle">Write or paste text, or open a file.</string>
+    <string name="close">Close</string>
+
+    <string name="import_title">Import text</string>
+    <string name="import_subtitle">Choose the source of the text you want to listen to.</string>
+    <string name="import_pdf">PDF file</string>
+    <string name="import_pdf_sub">Text document in PDF format</string>
+    <string name="import_word">Word document</string>
+    <string name="import_word_sub">Document in DOCX format</string>
+    <string name="import_txt">Text file</string>
+    <string name="import_txt_sub">Plain text in TXT format</string>
+    <string name="import_image">Image</string>
+    <string name="import_image_sub">Extract text from an image</string>
+    <string name="import_camera">Camera</string>
+    <string name="import_camera_sub">Take a photo of the text</string>
+    <string name="ocr_running">Extracting text from the image…</string>
+    <string name="ocr_no_text">We couldn\'t find any clear text in this image. Try a clearer, better-lit photo.</string>
+    <string name="ocr_failed">We couldn\'t read this image. Try another one.</string>
+    <string name="ocr_label_image">Text from image</string>
+    <string name="ocr_label_camera">Text from camera</string>
+    <string name="hero_phrase_1">Write, import, and listen with ease.</string>
+    <string name="hero_phrase_2">Turn your lessons into voice…</string>
+    <string name="hero_phrase_3">Photograph a page and hear it…</string>
+    <string name="hero_phrase_4">Give your eyes a short rest…</string>
+    <string name="success_paste">Text pasted successfully</string>
+    <string name="success_import">Text imported successfully</string>
+    <string name="success_ocr">Text extracted from the image</string>
+
+    <string name="voice_sheet_title">Choose a voice</string>
+    <string name="voice_sheet_subtitle">Listen to a preview, then pick your reading voice.</string>
+    <string name="voice_group_ar">Arabic</string>
+    <string name="voice_group_fr">French</string>
+    <string name="voice_group_en">English</string>
+    <string name="voice_system">System voice</string>
+    <string name="voice_number_format">Voice %d</string>
+    <string name="voice_on_device">On device</string>
+    <string name="voice_online">Needs internet</string>
+    <string name="voice_preview_desc">Preview voice</string>
+    <string name="voice_loading">Loading voices…</string>
+    <string name="voice_none">No voices are available on this device.</string>
+    <string name="voice_sample_ar">مرحبًا، هذا مثال على صوت القراءة.</string>
+    <string name="voice_sample_fr">Bonjour, ceci est un exemple de voix de lecture.</string>
+    <string name="voice_sample_en">Hello, this is a sample of the reading voice.</string>
+    <string name="voice_panel_format">%1$s · %2$s</string>
+
+    <string name="file_fallback_name">File</string>
+    <string name="error_doc_unsupported">The .doc format is not supported; please save the file as .docx</string>
+    <string name="error_file_open">Couldn\'t open the selected file</string>
+    <string name="error_file_empty">The file is empty and contains no readable text</string>
+    <string name="error_file_password">The file is password-protected and can\'t be opened</string>
+    <string name="error_file_scanned">This file is a scanned image; use OCR to read it</string>
+    <string name="error_file_read">Something went wrong reading the file, or the file is damaged</string>
+    <plurals name="character_count">
+        <item quantity="one">%s character</item>
+        <item quantity="other">%s characters</item>
+    </plurals>
+</resources>

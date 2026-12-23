@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lecteur de texte</string>
+    <string name="app_subtitle">Text Reader</string>
+    <string name="open_file">Ouvrir un fichier</string>
+    <string name="theme_toggle_desc">Changer de thème</string>
+
+    <string name="banner_tag">Espace d\'écoute</string>
+    <string name="banner_title">Transformez le texte en voix</string>
+    <string name="banner_subtitle">Écrivez, importez et écoutez facilement.</string>
+
+    <string name="card_title_text">Texte</string>
+    <string name="default_char_count">0 caractère</string>
+    <string name="hint_write_text">Écrivez votre texte ici…</string>
+    <string name="paste_text">Coller le texte</string>
+    <string name="clear_text">Effacer le texte</string>
+
+    <string name="reading_control_title">Contrôle de lecture</string>
+    <string name="status_ready">Prêt à lire</string>
+    <string name="status_playing">Lecture en cours…</string>
+    <string name="status_paused">En pause</string>
+
+    <string name="voice_label">Voix</string>
+    <string name="voice_selection_label">Voix de lecture</string>
+    <string name="default_voice_name">Arabe · Voix du système</string>
+
+    <string name="read">Lire</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Reprendre</string>
+    <string name="stop">Arrêter</string>
+
+    <string name="tts_not_available">La synthèse vocale n\'est pas disponible</string>
+    <string name="write_something">Veuillez écrire un texte à lire</string>
+    <string name="reading_file">Lecture du fichier…</string>
+
+    <string name="empty_title">Commencez un nouveau texte</string>
+    <string name="empty_subtitle">Écrivez ou collez un texte, ou ouvrez un fichier.</string>
+    <string name="close">Fermer</string>
+
+    <string name="import_title">Importer un texte</string>
+    <string name="import_subtitle">Choisissez la source du texte que vous voulez écouter.</string>
+    <string name="import_pdf">Fichier PDF</string>
+    <string name="import_pdf_sub">Document texte au format PDF</string>
+    <string name="import_word">Document Word</string>
+    <string name="import_word_sub">Document au format DOCX</string>
+    <string name="import_txt">Fichier texte</string>
+    <string name="import_txt_sub">Texte brut au format TXT</string>
+    <string name="import_image">Image</string>
+    <string name="import_image_sub">Extraire le texte d\'une image</string>
+    <string name="import_camera">Appareil photo</string>
+    <string name="import_camera_sub">Photographiez le texte</string>
+    <string name="ocr_running">Extraction du texte de l\'image…</string>
+    <string name="ocr_no_text">Aucun texte clair trouvé dans cette image. Essayez une photo plus nette et mieux éclairée.</string>
+    <string name="ocr_failed">Impossible de lire cette image. Essayez-en une autre.</string>
+    <string name="ocr_label_image">Texte depuis une image</string>
+    <string name="ocr_label_camera">Texte depuis l\'appareil photo</string>
+    <string name="hero_phrase_1">Écrivez, importez et écoutez facilement.</string>
+    <string name="hero_phrase_2">Transformez vos cours en voix…</string>
+    <string name="hero_phrase_3">Photographiez une page et écoutez-la…</string>
+    <string name="hero_phrase_4">Offrez une courte pause à vos yeux…</string>
+    <string name="success_paste">Texte collé avec succès</string>
+    <string name="success_import">Texte importé avec succès</string>
+    <string name="success_ocr">Texte extrait de l\'image</string>
+
+    <string name="voice_sheet_title">Choisir la voix</string>
+    <string name="voice_sheet_subtitle">Écoutez un aperçu, puis choisissez la voix de lecture.</string>
+    <string name="voice_group_ar">Arabe</string>
+    <string name="voice_group_fr">Français</string>
+    <string name="voice_group_en">Anglais</string>
+    <string name="voice_system">Voix du système</string>
+    <string name="voice_number_format">Voix %d</string>
+    <string name="voice_on_device">Sur l\'appareil</string>
+    <string name="voice_online">Nécessite Internet</string>
+    <string name="voice_preview_desc">Aperçu de la voix</string>
+    <string name="voice_loading">Chargement des voix…</string>
+    <string name="voice_none">Aucune voix n\'est disponible sur cet appareil.</string>
+    <string name="voice_sample_ar">مرحبًا، هذا مثال على صوت القراءة.</string>
+    <string name="voice_sample_fr">Bonjour, ceci est un exemple de voix de lecture.</string>
+    <string name="voice_sample_en">Hello, this is a sample of the reading voice.</string>
+    <string name="voice_panel_format">%1$s · %2$s</string>
+
+    <string name="file_fallback_name">Fichier</string>
+    <string name="error_doc_unsupported">Le format .doc n\'est pas pris en charge ; enregistrez le fichier en .docx</string>
+    <string name="error_file_open">Impossible d\'ouvrir le fichier sélectionné</string>
+    <string name="error_file_empty">Le fichier est vide et ne contient aucun texte lisible</string>
+    <string name="error_file_password">Le fichier est protégé par mot de passe et ne peut pas être ouvert</string>
+    <string name="error_file_scanned">Ce fichier est une image scannée ; utilisez l\'OCR pour le lire</string>
+    <string name="error_file_read">Une erreur est survenue lors de la lecture du fichier, ou le fichier est endommagé</string>
+    <plurals name="character_count">
+        <item quantity="one">%s caractère</item>
+        <item quantity="other">%s caractères</item>
+    </plurals>
+</resources>

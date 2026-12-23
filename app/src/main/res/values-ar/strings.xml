@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قارئ النصوص</string>
+    <string name="app_subtitle">Text Reader</string>
+    <string name="open_file">فتح ملف</string>
+    <string name="theme_toggle_desc">تبديل المظهر</string>
+
+    <string name="banner_tag">مساحة الاستماع</string>
+    <string name="banner_title">حوّل النص إلى صوت</string>
+    <string name="banner_subtitle">اكتب، استورد، واستمع بسهولة.</string>
+
+    <string name="card_title_text">النص</string>
+    <string name="default_char_count">0 حرف</string>
+    <string name="hint_write_text">اكتب نصّك هنا…</string>
+    <string name="paste_text">لصق النص</string>
+    <string name="clear_text">مسح النص</string>
+
+    <string name="reading_control_title">التحكّم بالقراءة</string>
+    <string name="status_ready">جاهز للقراءة</string>
+    <string name="status_playing">جاري القراءة…</string>
+    <string name="status_paused">متوقف مؤقتاً</string>
+
+    <string name="voice_label">الصوت</string>
+    <string name="voice_selection_label">صوت القراءة</string>
+    <string name="default_voice_name">العربية · صوت النظام</string>
+
+    <string name="read">اقرأ</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="resume">استئناف</string>
+    <string name="stop">إيقاف</string>
+
+    <string name="tts_not_available">Text-to-Speech غير متوفر</string>
+    <string name="write_something">الرجاء كتابة نص للقرأة</string>
+    <string name="reading_file">جاري قراءة الملف…</string>
+
+    <string name="empty_title">ابدأ بنص جديد</string>
+    <string name="empty_subtitle">اكتب نصًا أو الصقه أو افتح ملفًا.</string>
+    <string name="close">إغلاق</string>
+
+    <string name="import_title">استيراد نص</string>
+    <string name="import_subtitle">اختر مصدر النص الذي تريد الاستماع إليه.</string>
+    <string name="import_pdf">ملف PDF</string>
+    <string name="import_pdf_sub">مستند نصي بصيغة PDF</string>
+    <string name="import_word">مستند Word</string>
+    <string name="import_word_sub">مستند بصيغة DOCX</string>
+    <string name="import_txt">ملف نصي</string>
+    <string name="import_txt_sub">نص عادي بصيغة TXT</string>
+    <string name="import_image">صورة</string>
+    <string name="import_image_sub">استخراج النص من صورة</string>
+    <string name="import_camera">الكاميرا</string>
+    <string name="import_camera_sub">التقط صورة للنص</string>
+    <string name="ocr_running">جاري استخراج النص من الصورة…</string>
+    <string name="ocr_no_text">ما لقينا حتى نص واضح في الصورة هذي. جرّب صورة أوضح وإضاءتها خير.</string>
+    <string name="ocr_failed">ما نجمناش نقراو الصورة هذي. جرّب صورة أخرى.</string>
+    <string name="ocr_label_image">نص من صورة</string>
+    <string name="ocr_label_camera">نص من الكاميرا</string>
+    <string name="hero_phrase_1">اكتب، استورد، واستمع بسهولة.</string>
+    <string name="hero_phrase_2">حوّل دروسك إلى صوت…</string>
+    <string name="hero_phrase_3">صوّر صفحة واسمعها…</string>
+    <string name="hero_phrase_4">امنح عينيك استراحة قصيرة…</string>
+    <string name="success_paste">تلصق النص بنجاح</string>
+    <string name="success_import">استوردنا النص بنجاح</string>
+    <string name="success_ocr">استخرجنا النص من الصورة</string>
+
+    <string name="voice_sheet_title">اختيار الصوت</string>
+    <string name="voice_sheet_subtitle">استمع إلى معاينة، ثم اختر صوت القراءة.</string>
+    <string name="voice_group_ar">العربية</string>
+    <string name="voice_group_fr">الفرنسية</string>
+    <string name="voice_group_en">الإنجليزية</string>
+    <string name="voice_system">صوت النظام</string>
+    <string name="voice_number_format">صوت %d</string>
+    <string name="voice_on_device">حسب الجهاز</string>
+    <string name="voice_online">يحتاج إنترنت</string>
+    <string name="voice_preview_desc">معاينة الصوت</string>
+    <string name="voice_loading">جاري تحميل الأصوات…</string>
+    <string name="voice_none">ما فماش أصوات متوفرة على الجهاز هذا.</string>
+    <string name="voice_sample_ar">مرحبًا، هذا مثال على صوت القراءة.</string>
+    <string name="voice_sample_fr">Bonjour, ceci est un exemple de voix de lecture.</string>
+    <string name="voice_sample_en">Hello, this is a sample of the reading voice.</string>
+    <string name="voice_panel_format">%1$s · %2$s</string>
+    <string name="file_fallback_name">ملف</string>
+    <string name="error_doc_unsupported">صيغة .doc غير مدعومة، يرجى حفظ الملف بصيغة .docx</string>
+    <string name="error_file_open">تعذر فتح الملف المستهدف</string>
+    <string name="error_file_empty">الملف فارغ ولا يحتوي على نص قابل للقراءة</string>
+    <string name="error_file_password">الملف محمي بكلمة مرور ولا يمكن فتحه</string>
+    <string name="error_file_scanned">الملف عبارة عن صورة مسحوبة ضوئياً وينبغي استخدام تقنية OCR لقراءته</string>
+    <string name="error_file_read">حدث خطأ أثناء قراءة الملف أو أن الملف تالف</string>
+    <plurals name="character_count">
+        <item quantity="zero">%s حرف</item>
+        <item quantity="one">حرف واحد</item>
+        <item quantity="two">حرفان</item>
+        <item quantity="few">%s أحرف</item>
+        <item quantity="many">%s حرفًا</item>
+        <item quantity="other">%s حرف</item>
+    </plurals>
+</resources>

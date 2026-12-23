@@ -1,0 +1,90 @@
+import com.android.build.OutputFile
+
+plugins { id 'com.android.application' }
+
+// Per-ABI version codes so split APKs can be distributed side by side.
+ext.abiCodes = ['armeabi-v7a': 1, 'arm64-v8a': 2, 'x86_64': 3]
+
+android {
+    namespace 'com.example.textreader'
+    compileSdk 35
+    defaultConfig {
+        applicationId "com.example.textreader"
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+        ndk { abiFilters 'armeabi-v7a', 'arm64-v8a', 'x86_64' }
+        // UI follows the system language: Arabic/French/English strings,
+        // English (default values/) is the fallback for other locales.
+        // Trimming library locale resources keeps resources.arsc small.
+        resConfigs 'ar', 'fr', 'en'
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+    }
+    // One APK per CPU architecture (+ universal fallback): a phone only
+    // downloads/installs its own Tesseract native libraries.
+    splits {
+        abi {
+            enable true
+            reset()
+            include 'armeabi-v7a', 'arm64-v8a', 'x86_64'
+            universalApk true
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        // Same shrinking as release, signed with the existing debug key so
+        // it installs over the current build keeping user data. This is the
+        // build installed on the phone for testing; real distribution still
+        // needs a proper release keystore decision.
+        minified {
+            initWith debug
+            minifyEnabled true
+            shrinkResources true
+            debuggable false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    packaging {
+        resources {
+            // BouncyCastle post-quantum parameter tables (picnic/sike/...):
+            // megabytes of .properties the PDF text extractor never reads.
+            excludes += ['org/bouncycastle/pqc/**']
+        }
+        jniLibs {
+            // Keep native libs compressed in the APK and load them directly
+            // (no extracted copy on disk).
+            useLegacyPackaging false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+android.applicationVariants.all { variant ->
+    variant.outputs.each { output ->
+        def abi = output.getFilter(OutputFile.ABI)
+        if (abi != null) {
+            output.versionCodeOverride =
+                    project.ext.abiCodes.get(abi, 0) * 1000 + variant.versionCode
+        }
+    }
+}
+
+dependencies {
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'com.tom-roush:pdfbox-android:2.0.27.0'
+    // Offline OCR (Arabic/French/English). Tesseract 5.5.1 via Tesseract4Android.
+    implementation 'cz.adaptech.tesseract4android:tesseract4android:4.9.0'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+}

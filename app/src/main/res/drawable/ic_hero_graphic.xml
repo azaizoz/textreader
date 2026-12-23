@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Dashed outer circle decorative ring -->
+    <path
+        android:strokeColor="#C5BFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M50,10 A40,40 0 1,1 49.9,10" />
+    <!-- Inner soft circle background -->
+    <path
+        android:fillColor="#DCD4FF"
+        android:pathData="M50,22 A28,28 0 1,1 49.9,22 Z" />
+    <!-- Center rounded square badge -->
+    <path
+        android:fillColor="#635BFF"
+        android:pathData="M37,32 L63,32 C68,32 72,36 72,41 L72,67 C72,72 68,76 63,76 L37,76 C32,76 28,72 28,67 L28,41 C28,36 32,32 37,32 Z" />
+    <!-- Equalizer bars inside badge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,50 C37,48.5 38.2,47 39.5,47 C40.8,47 42,48.5 42,50 L42,58 C42,59.5 40.8,61 39.5,61 C38.2,61 37,59.5 37,58 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,46 C44,44.5 45.2,43 46.5,43 C47.8,43 49,44.5 49,46 L49,62 C49,63.5 47.8,65 46.5,65 C45.2,65 44,63.5 44,62 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,42 C51,40.5 52.2,39 53.5,39 C54.8,39 56,40.5 56,42 L56,66 C56,67.5 54.8,69 53.5,69 C52.2,69 51,67.5 51,66 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,48 C58,46.5 59.2,45 60.5,45 C61.8,45 63,46.5 63,48 L63,60 C63,61.5 61.8,63 60.5,63 C59.2,63 58,61.5 58,60 Z" />
+</vector>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#7C73FF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#2B2456</color>
+    <color name="on_primary_container">#ECE9FF</color>
+
+    <color name="secondary">#A0A0B5</color>
+    <color name="on_secondary">#12121A</color>
+    <color name="secondary_container">#272738</color>
+    <color name="on_secondary_container">#F0F0F8</color>
+
+    <color name="background">#12121A</color>
+    <color name="on_background">#F0F0F8</color>
+
+    <color name="surface">#1B1B26</color>
+    <color name="on_surface">#F0F0F8</color>
+    <color name="surface_variant">#272738</color>
+    <color name="on_surface_variant">#A0A0B5</color>
+
+    <color name="outline">#2E2E40</color>
+    <color name="icon_tint">#7C73FF</color>
+
+    <!-- Custom design colors -->
+    <color name="banner_background">#241E38</color>
+    <color name="banner_border">#383054</color>
+    <color name="badge_background">#272738</color>
+    <color name="text_primary">#F0F0F8</color>
+    <color name="text_secondary">#A0A0B5</color>
+    <color name="button_outlined_bg">#222230</color>
+    <color name="button_outlined_text">#D0D0E0</color>
+
+    <color name="import_pdf_bg">#3A2226</color>
+    <color name="import_pdf_fg">#FF8A8A</color>
+    <color name="import_word_bg">#222A45</color>
+    <color name="import_word_fg">#8FA8FF</color>
+    <color name="import_txt_bg">#2B2456</color>
+    <color name="import_txt_fg">#A79DFF</color>
+    <color name="import_image_bg">#1E3327</color>
+    <color name="import_image_fg">#6FD598</color>
+    <color name="import_camera_bg">#3A2E1A</color>
+    <color name="import_camera_fg">#F2B95C</color>
+</resources>
